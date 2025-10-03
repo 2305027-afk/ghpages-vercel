@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(221, 252, 252);
+}
+
+.box1{
+   height: 55px;
+   width: 100%; 
+   background-color: rgb(243, 163, 43);
+}
+
+.box2{
+    height: 55px;
+    width: 100%;
+    background-color: aqua;
+    margin-top: 25px;
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
